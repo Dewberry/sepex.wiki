@@ -6,7 +6,7 @@ https://plantuml.com/ is used to generate PNGs.
 
 ### Logging
 The following diagram explains how logging is handled in different scenarios. For simplicity, this diagram is created for an `async` job running on a cloud platform. Jobs with different configurations have "almost" identical sequences.
-![image](https://github.com/Dewberry/process-api/assets/53625184/10959d72-2fe1-4f8c-b390-a8740732f1f1)
+![image](https://github.com/Dewberry/process-api/assets/53625184/6f86c0ef-c467-4751-adad-32450bd87a50)
 
 
 
