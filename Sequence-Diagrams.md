@@ -1,5 +1,7 @@
-Welcome to the sequence diagrams documentation. This page aims to explain the flow of activities for the process-api system.  
+Welcome to the sequence diagrams documentation. This page aims to explain the flow of activities for the process-api system.
 The source code of all UML Diagrams is located at `./api/uml`.
+
+Testing
 
 https://plantuml.com/ is used to generate PNGs.
 
